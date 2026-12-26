@@ -3,29 +3,117 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Texas Movement International | $1,000 Websites Built in 7 Days</title>
-  <meta name="description" content="Texas Movement International builds polished websites for small businesses. $1,000 one-time. Seven-day turnaround. Media, HERO, and Social initiatives.">
+  <title>Texas Movement International | 7-Day Lead &amp; Intake Fix for Small Business</title>
+  <meta name="description" content="Texas Movement Consulting fixes how small businesses and organizations get found and contacted: a fast static site, a working contact form, a booking link, and consistent listings. $1,000, built in seven days.">
   <link rel="canonical" href="https://texasmovement.com/">
+  <meta name="robots" content="index, follow">
 
-  <!-- Favicon: replaces any default/placeholder tab icon -->
+  <!-- Favicon: TMC logo, no third-party tab icon -->
   <link rel="icon" type="image/jpeg" href="src/images/tmc-logo-2027.jpeg">
 
-  <!-- Open Graph / Social Sharing -->
+  <!-- Open Graph / Social Sharing (single source: the same logo file) -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://texasmovement.com/">
-  <meta property="og:title" content="Texas Movement International | $1,000 Websites Built in 7 Days">
-  <meta property="og:description" content="Professional websites for small businesses. $1,000 one-time. Seven-day turnaround.">
-  <meta property="og:image" content="https://texasmovement.com/TMCLogo26.png">
-  <meta property="og:image:alt" content="Texas Movement International logo">
+  <meta property="og:title" content="Texas Movement International | 7-Day Lead &amp; Intake Fix for Small Business">
+  <meta property="og:description" content="One correct set of hours, contacts, and a working intake form. Seven days. $1,000.">
+  <meta property="og:image" content="https://texasmovement.com/src/images/tmc-logo-2027.jpeg">
+  <meta property="og:image:alt" content="Texas Movement Consulting logo: TMC monogram with upward arrow">
   <meta property="og:site_name" content="Texas Movement International">
 
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Texas Movement International | $1,000 Websites Built in 7 Days">
-  <meta name="twitter:description" content="Professional websites for small businesses. $1,000 one-time. Seven-day turnaround.">
-  <meta name="twitter:image" content="https://texasmovement.com/TMCLogo26.png">
+  <!-- Twitter Card (summary: the share image is square) -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Texas Movement International | 7-Day Lead &amp; Intake Fix for Small Business">
+  <meta name="twitter:description" content="One correct set of hours, contacts, and a working intake form. Seven days. $1,000.">
+  <meta name="twitter:image" content="https://texasmovement.com/src/images/tmc-logo-2027.jpeg">
+
+  <!-- Structured data: facts mirror the visible copy exactly -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://texasmovement.com/#org",
+        "name": "Texas Movement International LLC",
+        "url": "https://texasmovement.com/",
+        "logo": "https://texasmovement.com/src/images/tmc-logo-2027.jpeg",
+        "email": "lexmathai@gmail.com",
+        "telephone": "+1-872-210-2505",
+        "founder": { "@type": "Person", "name": "Alexander Mathai" },
+        "address": { "@type": "PostalAddress", "addressLocality": "Chicago", "addressRegion": "IL", "addressCountry": "US" },
+        "description": "Parent organization for businesses and initiatives across consulting, media, product, and community."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://texasmovement.com/#website",
+        "url": "https://texasmovement.com/",
+        "name": "Texas Movement International",
+        "publisher": { "@id": "https://texasmovement.com/#org" }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://texasmovement.com/#service",
+        "name": "7-Day Lead & Intake Fix",
+        "provider": { "@id": "https://texasmovement.com/#org" },
+        "areaServed": "US",
+        "description": "A fast static website or landing page, a working contact form, a booking link, Google Business Profile and directory cleanup, and a one-page operating playbook. Seven calendar days after scope, deposit, and content are received.",
+        "offers": { "@type": "Offer", "price": "1000", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does the 7-Day Lead & Intake Fix include?",
+            "acceptedAnswer": { "@type": "Answer", "text": "A static website or landing page, a working contact form, a booking link, Google Business Profile and directory cleanup, and a one-page operating playbook." }
+          },
+          {
+            "@type": "Question",
+            "name": "When do the seven days start?",
+            "acceptedAnswer": { "@type": "Answer", "text": "After the project scope is confirmed, the deposit is paid, and all required content and access are received." }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I own the website?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. You receive all website files and documentation." }
+          },
+          {
+            "@type": "Question",
+            "name": "What is not included?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Website security cleanup, case-management or health-records software, and staffing are outside scope. We refer these to specialists." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 
   <link rel="stylesheet" href="assets/css/styles.css">
+
+  <!-- Page-specific additions until merged into styles.css -->
+  <style>
+    .pill{display:inline-block;font-size:.8125rem;font-weight:600;letter-spacing:.02em;border:1px solid var(--color-border);border-radius:99px;padding:2px 12px;color:var(--color-text-light);background:var(--color-bg);margin-bottom:var(--spacing-md)}
+    .nav-details{margin-left:auto}
+    .nav-details summary{list-style:none;cursor:pointer;font-weight:600;font-size:.9375rem;padding:8px 14px;border:1px solid var(--color-border);border-radius:4px;background:var(--color-bg)}
+    .nav-details summary::-webkit-details-marker{display:none}
+    .nav-details summary::after{content:" \25BE"}
+    .nav-details[open] summary::after{content:" \25B4"}
+    .nav-details summary:focus-visible{outline:3px solid var(--color-secondary);outline-offset:2px}
+    @media (min-width:769px){
+      .nav-details summary{display:none}
+    }
+    @media (max-width:768px){
+      /* Override styles.css JS-dependent hidden nav: <details> controls visibility natively */
+      .primary-nav{position:static;transform:none;opacity:1;pointer-events:auto;border:0;padding:0;background:transparent}
+      .primary-nav ul{flex-direction:column;align-items:stretch;gap:6px;margin-top:10px;width:100%}
+      .header-content{flex-wrap:wrap}
+    }
+    details.faq-item{background:var(--color-bg);border:1px solid var(--color-border);border-radius:4px;padding:14px 18px;margin-bottom:10px}
+    details.faq-item summary{font-weight:600;cursor:pointer;font-family:var(--font-display);font-size:1.1rem;color:var(--color-primary)}
+    details.faq-item summary:focus-visible{outline:3px solid var(--color-secondary);outline-offset:2px}
+    details.faq-item p{margin:10px 0 0;color:var(--color-text-light)}
+    .offer-notes p{margin-bottom:var(--spacing-sm)}
+  </style>
 </head>
 <body>
   <a href="#main" class="skip-link">Skip to main content</a>
@@ -34,70 +122,132 @@
     <div class="container">
       <div class="header-content">
         <a href="index.html" class="brand-mark">Texas Movement</a>
-        <button class="mobile-nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-        <nav id="primary-nav" class="primary-nav" aria-label="Primary">
-          <ul>
-            <li><a href="index.html" aria-current="page">Home</a></li>
-            <li><a href="consulting.html">Consulting</a></li>
-            <li><a href="media.html">Media</a></li>
-            <li><a href="hero.html">HERO</a></li>
-            <li><a href="social.html">Social</a></li>
-            <li><a href="consulting.html#inquiry" class="btn btn-primary">Get a $1,000 Website</a></li>
-          </ul>
-        </nav>
+        <details class="nav-details" open>
+          <summary>Menu</summary>
+          <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+            <ul>
+              <li><a href="#offer">Offer</a></li>
+              <li><a href="#process">Process</a></li>
+              <li><a href="#faq">FAQ</a></li>
+              <li><a href="#businesses">Businesses</a></li>
+              <li><a href="#review" class="btn btn-primary">Get a free review</a></li>
+            </ul>
+          </nav>
+        </details>
       </div>
     </div>
   </header>
 
   <main id="main">
     <!-- HERO -->
-    <section class="hero">
+    <section class="hero" id="top">
       <div class="container">
-        <span class="pill">Texas Movement International</span>
-        <h1>A polished website for your business.<br>$1,000. Built in 7 days.</h1>
-        <p class="hero-support">Texas Movement Consulting builds clean, mobile-friendly websites for small businesses using straightforward static HTML—without an unnecessary framework or complicated editing system.</p>
+        <span class="pill">Texas Movement Consulting &middot; Chicago</span>
+        <h1>One correct set of hours and contacts, everywhere. A working intake form. Seven days.</h1>
+        <p class="hero-support">We fix how small businesses and organizations get found and contacted: a fast, simple website, a contact form that works, a booking link, and consistent listings. $1,000, one time.</p>
         <div class="hero-actions">
-          <a href="consulting.html#inquiry" class="btn btn-primary btn-large">Start Your Website</a>
-          <a href="#businesses" class="btn btn-secondary btn-large">Explore Texas Movement</a>
+          <a href="#review" class="btn btn-primary btn-large">Start with a free review</a>
+          <a href="#offer" class="btn btn-secondary btn-large">See what's included</a>
         </div>
         <p class="hero-note"><strong>Seven-day delivery</strong> begins after your project scope is confirmed, your deposit is paid, and all required content and access are received.</p>
       </div>
     </section>
 
-    <!-- WHY THIS OFFER -->
-    <section class="section">
+    <!-- OFFER -->
+    <section id="offer" class="section">
       <div class="container">
-        <h2>Why this offer</h2>
+        <h2>The 7-Day Lead &amp; Intake Fix</h2>
         <div class="features-grid">
           <div class="feature">
-            <h3>Clear one-time price</h3>
-            <p>$1,000 for a focused website build. No hidden fees for the build itself.</p>
+            <h3>Fast, simple website</h3>
+            <p>Clean, mobile-friendly static HTML and CSS. No framework, no plugin stack to maintain.</p>
           </div>
           <div class="feature">
-            <h3>Seven-day delivery</h3>
-            <p>Once scope is confirmed and materials received, your site is built in seven calendar days.</p>
+            <h3>Working contact form</h3>
+            <p>Inquiries go to one inbox you control.</p>
           </div>
           <div class="feature">
-            <h3>Thoughtful design</h3>
-            <p>Clean layouts designed for your business, with mobile responsiveness built in.</p>
+            <h3>Booking link</h3>
+            <p>People can schedule with you without back-and-forth.</p>
           </div>
           <div class="feature">
-            <h3>Straightforward files</h3>
-            <p>Static HTML and CSS. No complex frameworks. No CMS plugin stack to maintain.</p>
+            <h3>Listing cleanup</h3>
+            <p>Hours, address, phone, and email made consistent across your Google Business Profile and key directories.</p>
           </div>
           <div class="feature">
-            <h3>Clear scope</h3>
-            <p>You know exactly what's included before work begins. No scope creep.</p>
+            <h3>One-page playbook</h3>
+            <p>A short guide so your team handles inquiries the same way every time.</p>
           </div>
           <div class="feature">
-            <h3>Proper handover</h3>
-            <p>You receive all website files and documentation. You own your site.</p>
+            <h3>You own it</h3>
+            <p>You receive all website files and documentation.</p>
           </div>
         </div>
+        <div class="offer-notes" style="margin-top:var(--spacing-lg)">
+          <p class="note"><strong>$1,000, one time.</strong> Seven calendar days begin after scope is confirmed, the deposit is paid, and all required content and access are received. Optional monthly upkeep is available; scope and price are TBD.</p>
+          <p class="note">Changes outside the agreed scope are quoted separately.</p>
+          <p class="note"><strong>Not included:</strong> website security cleanup, case-management or health-records software, and staffing. We refer these to specialists.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process" class="section section-alt">
+      <div class="container">
+        <h2>How it works</h2>
+        <div class="timeline-steps">
+          <div class="timeline-step">
+            <span class="step-number">1</span>
+            <div class="step-content">
+              <h3>Free review</h3>
+              <p>We look at your public information and send a short findings sheet.</p>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <span class="step-number">2</span>
+            <div class="step-content">
+              <h3>Scope and deposit</h3>
+              <p>You know exactly what is included before work begins.</p>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <span class="step-number">3</span>
+            <div class="step-content">
+              <h3>Seven-day build</h3>
+              <p>We build, connect, and clean up.</p>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <span class="step-number">4</span>
+            <div class="step-content">
+              <h3>Handover</h3>
+              <p>Files, documentation, and the one-page playbook.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container container-narrow">
+        <h2>Questions</h2>
+        <details class="faq-item">
+          <summary>What does the 7-Day Lead &amp; Intake Fix include?</summary>
+          <p>A static website or landing page, a working contact form, a booking link, Google Business Profile and directory cleanup, and a one-page operating playbook.</p>
+        </details>
+        <details class="faq-item">
+          <summary>When do the seven days start?</summary>
+          <p>After the project scope is confirmed, the deposit is paid, and all required content and access are received.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do I own the website?</summary>
+          <p>Yes. You receive all website files and documentation.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What is not included?</summary>
+          <p>Website security cleanup, case-management or health-records software, and staffing are outside scope. We refer these to specialists.</p>
+        </details>
       </div>
     </section>
 
@@ -105,11 +255,11 @@
     <section id="businesses" class="section section-alt">
       <div class="container">
         <h2>The businesses</h2>
-        <p class="section-intro">Texas Movement International is the parent organization for distinct businesses and initiatives.</p>
+        <p class="section-intro">Texas Movement International is the parent organization for distinct businesses and initiatives. Consulting is the clearest current commercial offer.</p>
         <div class="cards-grid">
           <article class="card">
             <h3>Consulting</h3>
-            <p>$1,000 small-business websites, built in seven days once the project is ready.</p>
+            <p>The 7-Day Lead &amp; Intake Fix for small businesses and organizations.</p>
             <a href="consulting.html" class="card-link">Learn more</a>
           </article>
           <article class="card">
@@ -119,7 +269,7 @@
           </article>
           <article class="card">
             <h3>HERO</h3>
-            <p>The footwear brand within Texas Movement International.</p>
+            <p>The footwear brand within Texas Movement International. In development.</p>
             <a href="hero.html" class="card-link">Learn more</a>
           </article>
           <article class="card">
@@ -131,21 +281,60 @@
       </div>
     </section>
 
-    <!-- ABOUT PARENT -->
-    <section class="section">
+    <!-- ABOUT -->
+    <section id="about" class="section">
       <div class="container container-narrow">
-        <h2>About Texas Movement International</h2>
+        <h2>About</h2>
         <p>Texas Movement International LLC is based in Chicago and led by founder Alexander Mathai. The organization builds businesses and initiatives across consulting, media, product, and community.</p>
-        <p>The clearest current commercial offer is the $1,000 website build through Texas Movement Consulting. Other initiatives are in development or operate on different timelines.</p>
+        <p class="note">Case studies and client examples will be added here once available.</p>
+      </div>
+    </section>
+
+    <!-- FREE REVIEW FORM -->
+    <section id="review" class="section section-alt">
+      <div class="container container-narrow">
+        <h2>Get a free review</h2>
+        <p class="section-intro">Send your business name and website. We'll reply with a short findings sheet.</p>
+
+        <form action="https://formspree.io/f/mpqewaod" method="POST" class="inquiry-form">
+          <div class="form-group">
+            <label for="name">Your name *</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="form-group">
+            <label for="org">Business or organization</label>
+            <input type="text" id="org" name="organization" autocomplete="organization">
+          </div>
+          <div class="form-group">
+            <label for="site">Website or link</label>
+            <input type="text" id="site" name="website" inputmode="url" placeholder="example.com or leave blank">
+          </div>
+          <div class="form-group">
+            <label for="msg">What would you like fixed?</label>
+            <textarea id="msg" name="message" rows="4"></textarea>
+          </div>
+          <input type="hidden" name="_subject" value="Free review request from texasmovement.com">
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Send</button>
+          </div>
+        </form>
+
+        <div class="form-note">
+          <p>We use this information only to prepare your review. Prefer email? <a href="mailto:lexmathai@gmail.com">lexmathai@gmail.com</a></p>
+        </div>
       </div>
     </section>
 
     <!-- FINAL CTA -->
     <section class="section section-cta">
       <div class="container">
-        <h2>Ready to build your website?</h2>
-        <p>Get a professional website for your small business. $1,000. Seven-day turnaround.</p>
-        <a href="consulting.html#inquiry" class="btn btn-primary btn-large">Start Your Website</a>
+        <h2>Ready to fix how customers find and contact you?</h2>
+        <p>Start with a free review. No obligation.</p>
+        <a href="#review" class="btn btn-primary btn-large">Get a free review</a>
       </div>
     </section>
   </main>
@@ -178,6 +367,14 @@
             <ul>
               <li><a href="mailto:lexmathai@gmail.com">lexmathai@gmail.com</a></li>
               <li><a href="tel:+18722102505">872-210-2505</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Site files</h4>
+            <ul>
+              <li><a href="robots.txt">robots.txt</a></li>
+              <li><a href="sitemap.xml">sitemap.xml</a></li>
+              <li><a href="llms.txt">llms.txt</a></li>
             </ul>
           </div>
         </div>
